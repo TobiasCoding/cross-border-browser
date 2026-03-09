@@ -1,0 +1,7 @@
+browser_session
+venv/
+downloads/
+__pycache__/
+_dev/
+*.log
+*.json
